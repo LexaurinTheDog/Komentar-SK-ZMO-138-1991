@@ -366,7 +366,7 @@ Odsek 3 nadväzuje na zákon o registri partnerov verejného sektora. Osoba, kto
 
 Ustanovenie § 9b zakladá osobitnú žalobnú legitimáciu na ochranu majetku obce pred netransparentnými prevodmi. Žalovať o neplatnosť právneho úkonu alebo o určenie vlastníctva obce k prevedenému majetku môže fyzická osoba s trvalým pobytom v obci, vlastník nehnuteľnosti v obci alebo osoba s právnym záujmom na veci, a to ak prevod nebol realizovaný v súlade s § 9a a § 9ab. Ide o formu kontroly zo strany obyvateľov, ktorí inak nie sú účastníkmi zmluvného vzťahu.
 
-Podľa odseku 2 možno žalobu podať do jedného roka odo dňa prevodu vlastníckeho práva na nadobúdateľa. Pri nehnuteľnostiach je dňom prevodu deň, ku ktorému nastanú účinky vkladu do katastra. Lehota je krátka a má chrániť právnu istotu nadobúdateľa.
+Podľa odseku 2 možno žalobu podať do jedného roka odo dňa prevodu vlastníckeho práva na nadobúdateľa. Zákon tento deň bližšie nevymedzuje; pri nehnuteľnostiach, ktorých vlastníctvo sa nadobúda vkladom do katastra, ním bude deň, ku ktorému nastanú účinky vkladu, a nie deň podpisu zmluvy. Lehota je krátka a má chrániť právnu istotu nadobúdateľa.
 
 ### § 9c
 

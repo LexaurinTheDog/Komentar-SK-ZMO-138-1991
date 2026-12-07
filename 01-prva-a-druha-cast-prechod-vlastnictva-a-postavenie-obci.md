@@ -310,7 +310,7 @@ Pri výklade je potrebné dôsledne rozlišovať, či záväzok vznikol pred dň
 
 > Do vlastníctva obcí prechádzajú s majetkom Slovenskej republiky podľa § 2d aj súvisiace majetkové práva a do hodnoty nadobúdaného majetku a majetkových práv aj súvisiace záväzky.
 
-Ustanovenie § 4c dopĺňa § 2d. Pri prechode pozemkov pod stavbami a priľahlých plôch do vlastníctva obce prechádzajú spolu s nimi aj súvisiace majetkové práva a súvisiace záväzky, a to do hodnoty nadobúdaného majetku a majetkových práv. Na rozdiel od § 4a a § 4b neobsahuje negatívny výpočet vylúčených záväzkov; pri pozemkoch sa vznik takých záväzkov z obdobia správy štátu predpokladá v menšom rozsahu. Súvisiacimi právami môžu byť napríklad práva z vecných bremien alebo pohľadávky z užívania pozemku.
+Ustanovenie § 4c dopĺňa § 2d. Pri prechode pozemkov pod stavbami a priľahlých plôch do vlastníctva obce prechádzajú spolu s nimi aj súvisiace majetkové práva a súvisiace záväzky, a to do hodnoty nadobúdaného majetku a majetkových práv. Na rozdiel od § 4a a § 4b neobsahuje negatívny výpočet vylúčených záväzkov, takže pri pozemkoch podľa § 2d na obec prechádzajú všetky súvisiace záväzky, obmedzené len hodnotovým limitom. Súvisiacimi právami môžu byť napríklad práva z vecných bremien alebo pohľadávky z užívania pozemku.
 
 ### § 5
 
@@ -362,7 +362,7 @@ Odsek 3 definuje správu majetku obce ako súhrn oprávnení a povinností sprá
 
 Odsek 4 vyjadruje kľúčovú zásadu: správca nemôže nadobudnúť majetok do svojho vlastníctva. Všetko, čo nadobudne, je vlastníctvom obce. Správca koná pri správe v mene obce, vrátane konania pred súdmi a inými orgánmi vo veciach spravovaného majetku. V spore o majetok spravovaný správcom tak správca vystupuje v mene obce ako vlastníka.
 
-Odsek 5 umožňuje obci vložiť majetok do základného imania alebo kapitálového fondu obchodnej spoločnosti alebo zo svojho majetku založiť právnu osobu. Tým majetok prestáva byť majetkom obce a stáva sa majetkom spoločnosti; obec získava podiel.
+Odsek 5 umožňuje obci vložiť majetok do základného imania alebo kapitálového fondu obchodnej spoločnosti alebo zo svojho majetku založiť právnickú osobu (poznámka pod čiarou uvádza Obchodný zákonník a zákon o neziskových organizáciách poskytujúcich všeobecne prospešné služby). Vložený majetok prestáva byť majetkom obce a stáva sa majetkom príslušnej právnickej osoby; obec namiesto neho získava účasť na tejto osobe, ktorá je ďalej jej majetkom (pri obchodnej spoločnosti spravidla obchodný podiel alebo akcie). Vklady do obchodných spoločností schvaľuje obecné zastupiteľstvo (§ 9 ods. 2 písm. f)).
 
 Odsek 6 zakotvuje povinnú písomnú formu všetkých právnych úkonov spojených s nakladaním s majetkom obce pod sankciou neplatnosti. Ide o jedno z najdôležitejších pravidiel zákona; vzťahuje sa na zmluvy o prevode, nájme, výpožičke aj na zriaďovanie vecných bremien.
 

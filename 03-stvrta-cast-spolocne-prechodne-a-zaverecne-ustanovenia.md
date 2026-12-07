@@ -282,7 +282,7 @@ Odsek 2 ukladal obciam do 1. júla 2004 uviesť do súladu s § 6 ods. 3 právne
 
 > Predaj majetku obce podľa § 9a ods. 1 písm. a) a c) alebo prenechávanie majetku obce do užívania podľa § 9aa ods. 1 nedokončené do 31. decembra 2024 sa dokončí podľa tohto zákona v znení účinnom do 31. decembra 2024.
 
-Ustanovenie § 15g je prechodným ustanovením k zmenám zákona účinným od 1. januára 2025, teda ku dňu, od ktorého je účinné aj komentované konsolidované znenie. Týka sa postupov podľa § 9a a § 9aa. Predaj podľa § 9a ods. 1 písm. a) a c) alebo prenechávanie do užívania podľa § 9aa ods. 1, ktoré neboli dokončené do 31. decembra 2024, sa dokončia podľa doterajšieho znenia. Rozhodujúce je, či bol postup začatý a nedokončený k uvedenému dňu; postupy začaté po 1. januári 2025 sa riadia novým znením. Ustanovenie sa nevzťahuje na dražbu podľa § 9a ods. 1 písm. b).
+Ustanovenie § 15g je prechodným ustanovením k zmenám zákona účinným od 1. januára 2025, teda ku dňu, od ktorého je účinné aj komentované konsolidované znenie. Týka sa postupov podľa § 9a a § 9aa. Predaj podľa § 9a ods. 1 písm. a) a c) alebo prenechávanie do užívania podľa § 9aa ods. 1, ktoré neboli dokončené do 31. decembra 2024, sa dokončia podľa doterajšieho znenia. Rozhodujúce je, či bol postup začatý a nedokončený k uvedenému dňu; postupy začaté od 1. januára 2025 sa riadia novým znením. Ustanovenie sa nevzťahuje na dražbu podľa § 9a ods. 1 písm. b).
 
 ### § 16
 
