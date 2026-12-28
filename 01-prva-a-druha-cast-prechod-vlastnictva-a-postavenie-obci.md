@@ -90,6 +90,11 @@ Odsek 6 koordinuje prechod s privatizačnými predpismi. Veci podliehajúce prev
 
 Odsek 7 stanovuje okamih nadobudnutia: veci a majetkové práva podľa odsekov 1, 2 a 5 nadobudla obec priamo zo zákona dňom jeho účinnosti. Neskorší zápis do katastra (§ 14) má preto len deklaratórny význam. V súčasnej praxi má § 2 význam najmä pri preukazovaní pôvodu vlastníckeho práva obce, napríklad pri sporoch o vlastníctvo pozemkov či pri obnove evidencie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/19/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 10. 5. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-19-2022.md)
+  > „Zatiaľ čo nadobudnutie zo zákona v zmysle zákona č. 138/1991 Zb. predstavuje prechod vlastníctva, teda odvodený spôsob nadobudnutia vlastníctva, vydržanie vlastníctva je originárnym neodvodeným spôsobom nadobudnutia vlastníctva. Vydržaním pritom nadobúda vlastníctvo oprávnený držiteľ a nie vlastník. Inak povedané súčasné nadobudnutie vlastníctva zo zákona a vydržaním sa vzájomne vylučuje.“
+
 ### § 2a
 
 **Znenie predpisu:**
@@ -238,6 +243,11 @@ Písmená f) a g) sa týkajú majetkových účastí. Majetková účasť štát
 
 V praxi je § 3 dôležitý pri sporoch o určenie vlastníctva. Ak obec tvrdí, že vec nadobudla podľa § 2, musí sa vyporiadať aj s tým, či vec nespadá pod niektorú z výnimiek podľa § 3.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/159/2022](https://obcan.justice.sk/content/public/item/bce04eb9-cd47-4c72-8ca8-e1bba51aa4e9) — 28. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-159-2022.md)
+  > „Naviac je potrebné poukázať na omyl žalovanej, keď poukazuje na skutkový stav v rokoch 1949 až 1951, napriek tomu, že pre aplikáciu ustanovenia § 3 písm. d) zákona č. 138/1991 Zb. je podstatné, či bola predmetná vec v majetku iného zariadenia v štátnom vlastníctve v čase nadobudnutia účinnosti zákona č. 369/1990 Zb. o obecnom zriadení (23. 11. 1990), na ktorý odkazuje ustanovenie § 2 ods. 1 zákona č. 138/1991 Zb.“
+
 ### § 4 — Prechod ďalšieho majetku a záväzkov na obce
 
 **Znenie predpisu:**
@@ -367,6 +377,20 @@ Odsek 5 umožňuje obci vložiť majetok do základného imania alebo kapitálov
 Odsek 6 zakotvuje povinnú písomnú formu všetkých právnych úkonov spojených s nakladaním s majetkom obce pod sankciou neplatnosti. Ide o jedno z najdôležitejších pravidiel zákona; vzťahuje sa na zmluvy o prevode, nájme, výpožičke aj na zriaďovanie vecných bremien.
 
 Odsek 7 rozširuje primerané použitie vybraných ustanovení (§ 6 ods. 1, 3 až 6, § 6a, § 7, § 7a, § 9 ods. 1 a 2, § 9a až § 12) aj na majetok vo vlastníctve mestskej časti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/44/2024](https://obcan.justice.sk/content/public/item/b08f7343-25b3-47a3-826c-efb7cd88146b) — 25. 6. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-44-2024.md)
+  > „Vecne legitimovaným subjektom (z práv a povinností, ktoré mu vyplynuli z takéhoto zastúpenia) je potom v prvom rade samotný vlastník majetku - hl. mesto SR Bratislava (ako zastúpený), a v tomto prípade v druhom rade i správca tohto majetku (mestská časť Ružinov) titulom ustanovenia § 6 ods. 4 zák. č. 138/1991 Zb., ktoré ho oprávňuje konať v mene obce (mesta) pred súdmi a inými orgánmi vo veciach, ktoré sa týkajú majetku obce (mesta), ktorý spravuje.“
+  >
+  > „Z vyššie uvedeného tak vyplýva, že hoci sa odvolací súd v otázke posudzovania pasívnej vecnej legitimácie správcu majetku mesta odklonil od ustálenej rozhodovacej praxe dovolacieho súdu (tým, že napriek ustanoveniu § 6 ods. 4 zák. č. 138/1991 Zb. správcu za pasívne vecne legitimovaného nepovažoval), jeho rozhodnutie nemožno považovať za nesprávne, nakoľko pasívna vecná legitimácia v tomto smere svedčila aj samotnému vlastníkovi žalovaného bytu (hl. mestu SR Bratislave), ktorý v spore vystupoval na strane žalovaného.“
+- *NSS SR* [5Svk/54/2022](https://obcan.justice.sk/content/public/item/455a0f48-2a4b-4251-8a0f-c627b7ddab19) — 28. 3. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Svk-54-2022.md)
+  > „Otázku, ktorú je potrebné vyriešiť v tomto kasačnom konaní, je, či obec mohla do 31. októbra 2023 vložiť svoj majetok ako vklad do kapitálového fondu akciovej spoločnosti.“
+  >
+  > „V tejto súvislosti je potrebné dodať, že nastolenie rovnováhy medzi obcami a inými účastníkmi na obchodných spoločnostiach s ohľadom na kogentný a voči „verejnému“ majetku obce ochranný charakter ZoMO patrilo zákonodarcovi prostredníctvom novelizácie ZoMO, a nie súdom s ohľadom na súkromnoprávne normy Obchodného zákonníka a účel jeho jednotlivých inštitútov.“
+  >
+  > „Uvedené vzhľadom na znenie § 454 SSP však nič nemení na závere, že napadnuté uznesenie zastupiteľstva sťažovateľa bolo prijaté v rozpore s ustanovením § 6 ods. 5 ZoMO v znení účinnom do 31. októbra 2023.“
+  *Poznámka:* Rozhodnutie sa týka znenia § 6 ods. 5 do 31. 10. 2023; od 1. 11. 2023 zákon výslovne pripúšťa aj vklad do kapitálového fondu obchodnej spoločnosti.
 
 ### § 6a
 

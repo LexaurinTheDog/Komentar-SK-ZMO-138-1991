@@ -56,6 +56,13 @@ Odsek 4 ustanovil lehotu 12 mesiacov od účinnosti zákona na podanie návrhu n
 
 V súčasnej praxi má § 14 význam pri dodatočnom preukazovaní a zapisovaní vlastníctva obce. Ak obec doposiaľ nezapísala nehnuteľnosť nadobudnutú zo zákona, môže sa domáhať zápisu na základe zákona a listín preukazujúcich splnenie podmienok prechodu; protokoly a potvrdené zoznamy sú v tom kľúčovým dôkazom.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/114/2023](https://obcan.justice.sk/content/public/item/afda8d2b-e0bb-44b8-af98-1a895b5d9275) — 26. 6. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-114-2023.md)
+  > „Z citovaných ustanovení zákona o majetku obcí teda vyplýva, že obec nemôže svoje vnútorné presvedčenie o tom, že jej sporné nehnuteľnosti patria, odvodzovať čisto od nadobudnutia účinnosti zákona č. 138/1991 Zb.“
+  >
+  > „Práve zoznam, potvrdený orgánom miestnej štátnej správy a obecným zastupiteľstvom (§ 14 ods. 2 zák. č. 138/1991 Zb.), je potrebné považovať za listinu potvrdzujúcu, ktorý konkrétny majetok (identifikovaný parcelným číslom, č. LV a katastrálneho územia) prechádza do majetku obce, na základe ktorej listiny sa vlastníctvo obce zaznamená v katastri nehnuteľností; až z takého zoznamu možno odvodiť dobromyseľnosť obce, že je vlastníkom tej-ktorej nehnuteľnej veci.“
+
 ### § 14a
 
 **Znenie predpisu:**
@@ -309,6 +316,11 @@ Ustanovenie § 16 upravuje osobitný prechod pozemkov vo vojenských obvodoch. P
 Konsolidované znenie neobsahuje odsek 3; text pokračuje odsekom 4. Odsek 4 zaručuje zástupcom obcí vstup do vymedzených priestorov na účel posúdenia hospodárenia, za podmienok zaručujúcich ochranu zdravia a života. Odsek 5 ukladá obciam zachovávať účelové určenie týchto pozemkov na obranu štátu, čím sa vlastníctvo obce výrazne obmedzuje. Odsek 6 vyžaduje zápis vlastníckeho práva obcí a Slovenskej republiky do katastra nehnuteľností.
 
 Príklad: Obec vlastnila v roku 1949 pasienky, ktoré sa neskôr stali súčasťou vojenského obvodu. Od 1. novembra 1994 je ich vlastníčkou obec, nemôže ich však využívať spôsobom, ktorý by narušil ich určenie na obranu štátu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/39/2018](https://obcan.justice.sk/content/public/item/9b137111-2449-4c0b-825b-c714413b0e70) — 23. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-39-2018.md)
+  > „Ústavný súd v predmetnom uznesení pritom jednoznačne vyslovil, že ústavnosť zákona č. 147/1995 Z.z. a tým aj ustanovenia § 16 ods. 1 a ods. 2, ktoré individualizovalo majetok a podmienky, za ktorých vlastnícke právo k tomuto majetku prejde na obce s účinnosťou od 1. novembra 1994, bola úspešne otestovaná už nálezom ústavného súdu sp. zn. PL. ÚS 30/95 zverejnenom v Zbierke zákonov pod č. 130/1996 Z.z. To znamená, že v posudzovanej veci bola na zistený skutkový stav jedinou, do úvahy prichádzajúcou možnosťou, aplikácia ustanovenia § 16 ods. 1 a 2 zákona č. 138/1991 Zb. o majetku obcí v znení jeho novely č. 147/1995 Z.z. s tým, že žalobca bol pre úspech v konaní povinný preukázať splnenie všetkých podmienok na prechod vlastníckeho práva zo štátu na obec k 1. novembru 1994 podľa zákona č. 138/1991 Zb. o majetku obcí v znení jeho novely vykonanej zákonom č. 147/1995 Z.z. a nie zákonom č. 245/1994 Z.z.“
 
 ### § 18 — Účinnosť
 

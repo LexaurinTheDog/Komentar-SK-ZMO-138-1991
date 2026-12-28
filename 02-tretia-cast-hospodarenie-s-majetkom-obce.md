@@ -30,6 +30,13 @@ Povinnosť podľa písmena c) má značný praktický dosah. Nečinnosť pri vym
 
 Príklad: Nájomca obecného nebytového priestoru prestane platiť nájomné. Starosta je povinný pohľadávku včas uplatniť, prípadne žalovať; ak ju nechá premlčať bez toho, aby zásady hospodárenia upravovali dôvod na upustenie od vymáhania, porušuje § 7 ods. 2 písm. c).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/156/2022](https://obcan.justice.sk/content/public/item/6823c0ba-9012-4203-8e3e-952021d776c0) — 16. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-156-2022.md)
+  > „Pod nakladaním s majetkom obce, resp. pod majetkovoprávnymi úkonmi obce, sa okrem jasne vymedzených úkonov (§ 9 ods. 2 zákona č. 138/1991 Zb.) rozumie rozsah právnych úkonov vrátane takých, ktorými sa právny vzťah nielen zakladá, ale aj mení alebo ruší (výpoveď, odstúpenie od zmluvy). Z pohľadu materiálnych požiadaviek na právne úkony sú obce, ich orgány a organizácie povinné hospodáriť s majetkom obce v prospech rozvoja obce a jej občanov. Ide o generálnu klauzulu obsahujúcu materiálnu požiadavku účelu a obsahu právnych úkonov (§ 7 ods. 1 zákona č. 138/1991 Zb.). Okrem materiálnej generálnej klauzuly sú dôležité aj formálne (procesné a kompetenčné) pravidlá robenia právnych úkonov. Všeobecným následkom porušenia procesných a kompetenčných pravidiel pri robení majetkovoprávnych úkonov obce je v zmysle ustálenej judikatúry najvyššieho súdu - absolútna neplatnosť právneho úkonu, resp. nejde o prejav vôle a nevyvoláva preto ani žiadne právne účinky.“
+- *NSS SR* [7Svk/5/2022](https://obcan.justice.sk/content/public/item/1fcf7a03-2406-49a1-9abc-97680ca37177) — 27. 6. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Svk-5-2022.md)
+  > „Takéto stanovenie základných povinností pri nakladaní s majetkom obcí a miest /mestských častí/ slúži zabezpečeniu minimálnej právnej istoty obyvateľov danej komunity. Poukazovanie žalovanou na interný … charakter informácie, ktorá má slúžiť ako podklad vnútornej porady alebo konzultácie a možno ju považovať v súlade s názorom ústavného súdu za výnimku zo všeobecného práva na sprístupnenie informácie nemá podľa názoru kasačného súdu oporu v ust. § 7 ods. 1 zák.č. 138/ 1991 Zb.“
+
 ### § 7a
 
 **Znenie predpisu:**
@@ -152,6 +159,16 @@ Odsek 3 ukladá Bratislave a Košiciam upraviť v štatúte, v akom rozsahu podl
 
 Príklad: Starosta podpíše kúpnu zmluvu na predaj obecného pozemku priamym predajom bez toho, aby zastupiteľstvo prevod schválilo. Takýto postup je v rozpore s § 9 ods. 2 písm. c).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/156/2022](https://obcan.justice.sk/content/public/item/6823c0ba-9012-4203-8e3e-952021d776c0) — 16. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-156-2022.md)
+  > „Ani fakt neschválenia zásad hospodárenia a nakladania s majetkom obce obecným zastupiteľstvom neodníma zastupiteľstvu kompetenciu záväzne sa vyjadrovať k najdôležitejším úkonom týkajúcim sa majetku obce. Obecné zastupiteľstvo tak bude musieť ad hoc odsúhlasiť každý pre obec dôležitý právny úkon. Medzi týmito úkonmi pritom nemusia byť len úkony uvedené v § 9 ods. 2 zákona č. 138/1991 Zb., ale zrejme akýkoľvek nie bežný úkon, resp. úkon, ktorý vzhľadom na svoj rozsah, obsah alebo súvislosti, za ktorých je urobený, nie je štandardne spojený s bežnou prevádzkou obce, najmä ak vytvára neočakávaný záväzok pre obec.“
+  >
+  > „Vychádzajúc z uvedeného dovolací súd na záver dodáva, že aj odstúpenie od kúpnej zmluvy, predmetom ktorej bol prevod spornej nehnuteľnosti urobené starostom obce bez predchádzajúceho schválenia odstúpenia obecným zastupiteľstvom, patrí medzi majetkovoprávne úkony obce, lebo v prípade účinného odstúpenia od zmluvy prichádza do úvahy vysporiadanie vzájomných vzťahov vyplývajúcich zo zrušenej zmluvy v zmysle § 451 a nasl. Občianskeho zákonníka.“
+- *NS SR* [8Cdo/17/2018](https://www.nsud.sk/data/att/d1f/513578.4d05d5.pdf) — 29. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-17-2018.md)
+  > „Dovolací súd má za to, že schválenie zmluvného prevodu vlastníctva nehnuteľného majetku obce vyjadrené v zápisnici a uznesení zo zasadnutia obecného zastupiteľstva, spĺňa požiadavku určitosti právneho úkonu ustanovenú v § 37 ods.1 OZ. Dovolací súd považuje odkaz na kvalifikovanú notársku zápisnicu za dostatočné označenie náležitostí zmluvného prevodu konkrétnej nehnuteľnosti v uznesení schváleného obecným zastupiteľstvom.“
+  *Poznámka:* Rozhodnutie sa týka prevodu z roku 2002, teda znenia § 9 ods. 2 písm. a) pred neskoršími novelami, ktoré upravili okruh úkonov schvaľovaných obecným zastupiteľstvom.
+
 ### § 9a
 
 **Znenie predpisu:**
@@ -263,6 +280,16 @@ Odsek 15 vymenúva výnimky, pri ktorých nie je potrebná súťaž, dražba ani
 Odsek 16 vyžaduje pri výnimkách podľa odseku 15 kúpnu cenu najmenej vo výške všeobecnej hodnoty, okrem prevodov sociálnemu podniku a z dôvodu hodného osobitného zreteľa, kde je nižšia cena prípustná. Zákazy podľa odsekov 13 a 14 sa pri výnimkách nepoužijú.
 
 Príklad: Obec chce predať pozemok so všeobecnou hodnotou 55 000 eur. Priamy predaj je vylúčený (odsek 10); obec musí zvoliť súťaž alebo dražbu, ak nejde o niektorý z prípadov odseku 15.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/162/2018](https://www.nsud.sk/data/att/88e/643192.45da62.pdf) — 28. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-162-2018.md)
+  > „S ohľadom na princíp zákazu retroaktivity podľa čl. 1 ods. 1 Ústavy Slovenskej republiky (ďalej len „ústava“), ak obecné zastupiteľstvo rozhodlo o prevode majetku obce formou zámennej zmluvy dňa 16. decembra 2010, nebolo povinné skutkovo zdôvodňovať osobitný zreteľ podľa § 9a ods. 8 písm. e/ zákona č. 138/1991 Zb., tak ako to predpokladá až znenie účinné od 1. januára 2011.“
+  >
+  > „Práve inštitút zámennej zmluvy však predstavuje jednu z výnimiek z pravidla prevodu obecného majetku najmenej za trhovú cenu. Dôvodom je skutočnosť, že za nehnuteľný majetok obce sa nezískava prevodom peňažná hodnota, ale naopak sa získa recipročne iný konkrétne určený nehnuteľný majetok od presne špecifikovaného subjektu.“
+  >
+  > „Dovolací súd preto zastáva názor, že v prípadoch zámennej zmluvy je dôvod hodný osobitného zreteľa v zásade vždy prítomný.“
+  *Poznámka:* Rozhodnutie posudzuje uznesenie z decembra 2010; súčasné znenie § 9a ods. 8 písm. e) vyžaduje trojpätinovú väčšinu všetkých poslancov, zdôvodnenie osobitného zreteľa a zverejnenie zámeru.
 
 ### § 9aa
 
