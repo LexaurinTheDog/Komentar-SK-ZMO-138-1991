@@ -169,6 +169,14 @@ Príklad: Starosta podpíše kúpnu zmluvu na predaj obecného pozemku priamym p
   > „Dovolací súd má za to, že schválenie zmluvného prevodu vlastníctva nehnuteľného majetku obce vyjadrené v zápisnici a uznesení zo zasadnutia obecného zastupiteľstva, spĺňa požiadavku určitosti právneho úkonu ustanovenú v § 37 ods.1 OZ. Dovolací súd považuje odkaz na kvalifikovanú notársku zápisnicu za dostatočné označenie náležitostí zmluvného prevodu konkrétnej nehnuteľnosti v uznesení schváleného obecným zastupiteľstvom.“
   *Poznámka:* Rozhodnutie sa týka prevodu z roku 2002, teda znenia § 9 ods. 2 písm. a) pred neskoršími novelami, ktoré upravili okruh úkonov schvaľovaných obecným zastupiteľstvom.
 
+**Rozhodnutie zastupiteľstva a jeho listinné zachytenie.** Pri predaji obecnej parcely z roku 2010 krajský súd považoval rozhodnutie zastupiteľstva za zákonnú podmienku prevodu. Pozmenená listina vytvárala zdanie súhlasu, ktorý zastupiteľstvo nedalo. Súd túto situáciu odlíšil od prípadu, keď by zastupiteľstvo samo pri schvaľovaní porušilo zákonné podmienky. Konanie starostu preto nepovažoval za dôvod odoprieť obci určenie vlastníctva (body 7 až 9).
+
+*Krajský súd v Žiline, rozsudok zo dňa 12. 10. 2016, [7Co/307/2016](https://obcan.justice.sk/content/public/item/af582224-0bec-425f-8e95-8c5e12c25dc9), ECLI:SK:KSZA:2016:5715215364.1.*
+
+**Čo zahŕňalo schválenie priameho predaja.** Pri posúdení prevodu z roku 2009 súd podľa odseku 2 písm. c) prihliadol aj na ďalšiu využiteľnosť pozemkov. Nezastavaná časť by mestu samostatne zostala nevyužiteľná. Schválenie predaja celku preto nepokrývalo záväzok previesť iba zastavanú časť (bod 37).
+
+*Krajský súd v Žiline, rozsudok zo dňa 28. 2. 2018, [13Cob/140/2017](https://obcan.justice.sk/content/public/item/9d8b5ca8-1602-4ff3-b0f4-0a9ce922073f), ECLI:SK:KSZA:2018:5611211360.6.*
+
 ### § 9a
 
 **Znenie predpisu:**
@@ -291,6 +299,10 @@ Príklad: Obec chce predať pozemok so všeobecnou hodnotou 55 000 eur. Priamy p
   > „Dovolací súd preto zastáva názor, že v prípadoch zámennej zmluvy je dôvod hodný osobitného zreteľa v zásade vždy prítomný.“
   *Poznámka:* Rozhodnutie posudzuje uznesenie z decembra 2010; súčasné znenie § 9a ods. 8 písm. e) vyžaduje trojpätinovú väčšinu všetkých poslancov, zdôvodnenie osobitného zreteľa a zverejnenie zámeru.
 
+**Zámena pozemkov v roku 2014.** Okresný súd pri posudzovaní dôvodu hodného osobitného zreteľa prihliadol na dlhodobé umiestnenie obecného pamätníka na cudzom pozemku a na vzdanie sa súvisiacich nárokov vlastníkmi. V tomto kontexte neuznal námietku založenú na príbuzenskom vzťahu nadobúdateľov k poslancovi.
+
+*Okresný súd Dolný Kubín, rozsudok zo dňa 9. 6. 2016, [5C/168/2015](https://obcan.justice.sk/content/public/item/cd6c55ec-e8c7-4f28-8260-37efd7181610), ECLI:SK:OSDK:2016:5415203177.10.*
+
 ### § 9aa
 
 **Znenie predpisu:**
@@ -394,6 +406,10 @@ Odsek 3 nadväzuje na zákon o registri partnerov verejného sektora. Osoba, kto
 Ustanovenie § 9b zakladá osobitnú žalobnú legitimáciu na ochranu majetku obce pred netransparentnými prevodmi. Žalovať o neplatnosť právneho úkonu alebo o určenie vlastníctva obce k prevedenému majetku môže fyzická osoba s trvalým pobytom v obci, vlastník nehnuteľnosti v obci alebo osoba s právnym záujmom na veci, a to ak prevod nebol realizovaný v súlade s § 9a a § 9ab. Ide o formu kontroly zo strany obyvateľov, ktorí inak nie sú účastníkmi zmluvného vzťahu.
 
 Podľa odseku 2 možno žalobu podať do jedného roka odo dňa prevodu vlastníckeho práva na nadobúdateľa. Zákon tento deň bližšie nevymedzuje; pri nehnuteľnostiach, ktorých vlastníctvo sa nadobúda vkladom do katastra, ním bude deň, ku ktorému nastanú účinky vkladu, a nie deň podpisu zmluvy. Lehota je krátka a má chrániť právnu istotu nadobúdateľa.
+
+**Oprávnenie podať žalobu a jej dôvodnosť.** Okresný súd uznal oprávnenie navrhovateľa domáhať sa určenia vlastníctva obce. Žalobu však zamietol. Navrhované výsluchy o záujme zachovať chodník nepovažoval za účelné, lebo súkromný záujem na skrátení cesty podľa súdu nerozhodoval o splnení podmienok prevodu.
+
+*Okresný súd Dolný Kubín, rozsudok zo dňa 9. 6. 2016, [5C/168/2015](https://obcan.justice.sk/content/public/item/cd6c55ec-e8c7-4f28-8260-37efd7181610), ECLI:SK:OSDK:2016:5415203177.10.*
 
 ### § 9c
 
